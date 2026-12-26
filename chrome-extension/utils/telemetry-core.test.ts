@@ -12,6 +12,8 @@ test('site() only ever yields the enum', () => {
   assert.equal(t.site('zchat'), 'zai');
   assert.equal(t.site('https://chatgpt.com/c/abc?x=1'), 'chatgpt');
   assert.equal(t.site('https://www.kimi.ai/chat'), 'kimi');
+  assert.equal(t.site('https://www.meta.ai/'), 'metaai');
+  assert.equal(t.site('https://meta.ai/prompt/ae395a10-267e-4caa-a489-af7689a35675'), 'metaai');
   assert.equal(t.site('https://evilchatgpt.com/'), 'other');
   assert.equal(t.site('evil.example.com'), 'other');
   assert.equal(t.site(undefined), 'other');

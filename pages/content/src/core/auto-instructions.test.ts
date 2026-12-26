@@ -12,6 +12,7 @@ test('new-chat pages vs open conversations', () => {
     '/prompts/1AbCdEfGh2IjKlMnOp', // aistudio
     '/a/chat/s/0f7c2b9e-aaaa-bbbb-cccc-1234567890ab', // deepseek
     '/chat/2f3e4d5c-6b7a-4899-8a7b-6c5d4e3f2a1b', // claude, grok
+    '/prompt/ae395a10-267e-4caa-a489-af7689a35675', // meta.ai
   ])
     assert.equal(isNewChatPath(p), false, p);
 });

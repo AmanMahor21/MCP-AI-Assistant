@@ -57,6 +57,7 @@ MCP SuperAssistant is a Chrome and Firefox extension that brings Model Context P
 - [Kimi](https://kimi.com/) ([kimi.ai](https://www.kimi.ai/))
 - [Qwen Chat](https://chat.qwen.ai/)
 - [Z Chat](https://chat.z.ai/)
+- [Meta AI](https://www.meta.ai/)
 
 
 ## Demo Video

@@ -221,6 +221,18 @@ export const WEBSITE_CONFIGS: Array<{
         useCodeMirrorExtraction: true
       },
     },
+    {
+      urlPattern: /^https:\/\/(?:www\.)?meta\.ai(\/|$)/,
+      config: {
+        // Collapsible v2 code blocks render a hidden .prose.hidden preview alongside the full
+        // .prose block, and off-screen blocks render pre.invisible. Exclude both.
+        targetSelectors: ['pre:not(.hidden pre):not(.invisible)'],
+        streamingContainerSelectors: ['pre:not(.hidden pre):not(.invisible)'],
+        function_result_selector: [
+          'div[data-message-item="true"][data-message-role="user"] span[data-slot="text"]',
+        ],
+      },
+    },
     // Add more website-specific configurations as needed
     // Example:
     // {

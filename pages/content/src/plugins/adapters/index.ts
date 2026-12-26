@@ -17,6 +17,7 @@ export { T3ChatAdapter } from './t3chat.adapter';
 export { MistralAdapter } from './mistral.adapter';
 export { GitHubCopilotAdapter } from './ghcopilot.adapter';
 export { ClaudeAdapter } from './claude.adapter';
+export { MetaAdapter } from './meta.adapter';
 
 
 // Export types

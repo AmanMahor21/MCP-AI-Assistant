@@ -18,6 +18,7 @@ export const SITES = [
   'zai',
   't3chat',
   'openrouter',
+  'metaai',
 ] as const;
 export const FEATURES = [
   'tool_run',
@@ -66,6 +67,7 @@ const HOSTS: [string, string][] = [
   ['chat.z.ai', 'zai'],
   ['t3.chat', 't3chat'],
   ['openrouter.ai', 'openrouter'],
+  ['meta.ai', 'metaai'],
 ];
 export const MAX_ERRORS_PER_DAY = 5;
 export const MAX_QUEUE = 50;

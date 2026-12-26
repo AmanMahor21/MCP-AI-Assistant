@@ -48,6 +48,7 @@ const manifest = {
     '*://*.chat.z.ai/*',
     '*://*.chat.qwen.ai/*',
     '*://*.claude.ai/*',
+    '*://*.meta.ai/*',
 
   ],
 
@@ -172,6 +173,12 @@ const manifest = {
     // Specific content script for Claude.ai tool call parsing
     {
       matches: ['*://*.claude.ai/*'],
+      js: ['content/index.iife.js'],
+      run_at: 'document_idle',
+    },
+    // Specific content script for Meta AI tool call parsing
+    {
+      matches: ['*://*.meta.ai/*'],
       js: ['content/index.iife.js'],
       run_at: 'document_idle',
     },

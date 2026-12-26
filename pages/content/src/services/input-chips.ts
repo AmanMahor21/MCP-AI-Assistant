@@ -19,6 +19,8 @@ const CHIP_HOST_OVERRIDES: Record<string, { font?: string; radius?: string }> = 
   'www.perplexity.ai': { font: "'FK Grotesk Neue', ui-sans-serif, sans-serif", radius: '10px' },
   'perplexity.ai': { font: "'FK Grotesk Neue', ui-sans-serif, sans-serif", radius: '10px' },
   'openrouter.ai': { radius: '8px' },
+  'meta.ai': { font: "optimisticAI, 'optimisticAI Fallback', Optimistic, system-ui, sans-serif", radius: '12px' },
+  'www.meta.ai': { font: "optimisticAI, 'optimisticAI Fallback', Optimistic, system-ui, sans-serif", radius: '12px' },
 };
 
 // --- host color sampling (native theming) -------------------------------

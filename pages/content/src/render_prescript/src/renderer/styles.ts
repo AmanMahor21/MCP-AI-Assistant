@@ -12,6 +12,8 @@ const HOST_OVERRIDES: Record<string, string> = {
   'www.perplexity.ai': `.function-block{--border-radius-lg:8px;--font-system:'FK Grotesk Neue',ui-sans-serif,sans-serif;}`,
   'chat.deepseek.com': `.function-block{--border-radius-lg:12px;}`,
   'grok.com': `.function-block{--border-radius-lg:12px;}`,
+  'meta.ai': `.function-block{--border-radius-lg:16px;--font-system:optimisticAI,'optimisticAI Fallback',Optimistic,system-ui,sans-serif;} .function-block.theme-dark{--dark-bg:#28292b;--dark-surface:#383838;}`,
+  'www.meta.ai': `.function-block{--border-radius-lg:16px;--font-system:optimisticAI,'optimisticAI Fallback',Optimistic,system-ui,sans-serif;} .function-block.theme-dark{--dark-bg:#28292b;--dark-surface:#383838;}`,
 };
 
 const baseStyles = `

@@ -30,6 +30,7 @@ import { KimiAdapter } from './adapters/kimi.adapter';
 import { ZAdapter } from './adapters/z.adapter';
 import { QwenAdapter } from './adapters/qwenchat.adapter';
 import { ClaudeAdapter } from './adapters/claude.adapter';
+import { MetaAdapter } from './adapters/meta.adapter';
 import { RemoteConfigPlugin } from './remote-config.plugin';
 
 
@@ -1021,6 +1022,28 @@ class PluginRegistry {
           id: 'claude-adapter',
           name: 'Claude Adapter',
           description: 'Specialized adapter for Claude.ai with chat input and form submission support',
+          version: '1.0.0',
+          enabled: true,
+          priority: 5,
+          settings: {
+            logLevel: 'info',
+            urlCheckInterval: 1000,
+          },
+        },
+      });
+
+      // Register MetaAdapter factory for Meta AI (meta.ai / www.meta.ai)
+      this.registerAdapterFactory({
+        name: 'meta-adapter',
+        version: '1.0.0',
+        type: 'website-adapter',
+        hostnames: ['meta.ai', 'www.meta.ai'],
+        capabilities: ['text-insertion', 'form-submission', 'file-attachment'],
+        create: () => new MetaAdapter(),
+        config: {
+          id: 'meta-adapter',
+          name: 'Meta AI Adapter',
+          description: 'Specialized adapter for Meta AI (meta.ai) with chat input, form submission, and file attachment support',
           version: '1.0.0',
           enabled: true,
           priority: 5,

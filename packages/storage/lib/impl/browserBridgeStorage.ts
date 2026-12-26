@@ -15,7 +15,8 @@ export type AiPlatformId =
   | 'openrouter'
   | 'zchat'
   | 'claude'
-  | 'copilot';
+  | 'copilot'
+  | 'metaai';
 
 export interface AiPlatformDef {
   id: AiPlatformId;
@@ -110,6 +111,12 @@ export const AI_PLATFORMS: Record<AiPlatformId, AiPlatformDef> = {
     label: 'GitHub Copilot',
     newChatUrl: 'https://github.com/copilot',
     hostPatterns: ['copilot.github.com'],
+  },
+  metaai: {
+    id: 'metaai',
+    label: 'Meta AI',
+    newChatUrl: 'https://www.meta.ai/',
+    hostPatterns: ['meta.ai'],
   },
 };
 

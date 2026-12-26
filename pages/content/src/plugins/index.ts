@@ -17,6 +17,7 @@ export { AIStudioAdapter } from './adapters/aistudio.adapter';
 export { MistralAdapter } from './adapters/mistral.adapter';
 export { GitHubCopilotAdapter } from './adapters/ghcopilot.adapter';
 export { ClaudeAdapter } from './adapters/claude.adapter';
+export { MetaAdapter } from './adapters/meta.adapter';
 export { SidebarPlugin } from './sidebar.plugin';
 export { createPluginContext } from './plugin-context';
 

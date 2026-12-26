@@ -35,6 +35,7 @@ const USER_MESSAGE_SELECTOR = [
   '[class*="UserMessage__"]', // GitHub Copilot
   '[class*="group/user"]', // Grok on X
   'div._9663006', // DeepSeek (hashed class; no stable attribute exists)
+  'div[data-message-item="true"][data-message-role="user"]', // Meta AI
 ].join(', ');
 const isInUserMessage = (el: Element): boolean => !!el.closest(USER_MESSAGE_SELECTOR);
 
@@ -53,7 +54,7 @@ const mayAutoRun = (name: string, block: Element): boolean =>
 const getBlockText = (block: HTMLElement): string => {
   const text = block.textContent || '';
   if (text.includes('\n')) return text.trim();
-  const lines = block.querySelectorAll('code > span.block');
+  const lines = block.querySelectorAll('code > span.block, code span.chl-line');
   return (lines.length > 1 ? Array.from(lines, l => l.textContent).join('\n') : text).trim();
 };
 
